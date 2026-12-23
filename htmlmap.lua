@@ -363,6 +363,7 @@ _M.htmlmap = {
   ["/s1n/measure"] = "https://semiceu.github.io/StatDCAT-AP/s1n/drafts/3.0.0/#measure",
   ["/s1n/numSeries"] = "https://semiceu.github.io/StatDCAT-AP/s1n/drafts/3.0.0/#numberOfDataSeries",
   ["/s1n/statUnitMeasure"] = "https://semiceu.github.io/StatDCAT-AP/s1n/drafts/3.0.0/#unitOfMeasurement",
+  ["/s1n/validityPeriod"] = "https://semiceu.github.io/StatDCAT-AP/s1n/drafts/3.0.0/#validityPeriod",
 
   --REST
   [ "/m8g/hasAddress" ] = " ",
